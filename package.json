@@ -1,0 +1,39 @@
+{
+  "name": "figma-access-skill",
+  "version": "1.0.0",
+  "description": "Figma API Client for Claude Code Skills - TypeScript/Node.js version",
+  "main": "dist/figma_client.js",
+  "types": "dist/figma_client.d.ts",
+  "bin": {
+    "figma-client": "./dist/figma_client.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node figma_client.ts",
+    "dev": "ts-node figma_client.ts",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "figma",
+    "api",
+    "design",
+    "claude",
+    "skill"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
